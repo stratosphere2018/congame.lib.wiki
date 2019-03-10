@@ -1,5 +1,7 @@
 # 入力検知
 
+v0.1~
+
 ## 関数
 
 * [GetKey](https://github.com/stratosphere2018/congame.lib/wiki/GetKey)
