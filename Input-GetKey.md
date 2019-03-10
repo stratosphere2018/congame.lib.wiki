@@ -1,0 +1,6 @@
+# KEY_STATE GetKey(KEYS keycode)
+
+* keycode : キー状態を見たいキーのキーコード
+* 戻り値 : KEY_STATE
+----
+指定したキーの状態を KEY_STATE 型で返します。
