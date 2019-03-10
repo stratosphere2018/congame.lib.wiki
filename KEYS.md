@@ -1,7 +1,7 @@
 # enum KEYS
 
-キーコード列挙体
-
-## Version
-
 v0.1~
+
+## Description
+
+キーコード列挙体
